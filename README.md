@@ -9,7 +9,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 ### How to Run
 1. Install dependencies: `pip install -r requirements.txt`
-2. Open `notebooks/shop_sales_analysis.ipynb` in Jupyter Notebook or Google Colab.
+2. Open `notebooks/shop_sales_analysis.ipynb` in  Google Colab.
 3. Run all cells.
 
 ### Dataset
